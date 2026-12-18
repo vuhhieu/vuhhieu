@@ -28,8 +28,6 @@
 |---|---|---|
 | **MCP-CAPCUT** | MCP server that turns raw footage into CapCut drafts: rough cuts, titles, subtitles, chapters | Python · MCP · AI |
 | **spaceweb-site** | Modern, fast website | Astro |
-| **[TTTN](https://github.com/vuhhieu/TTTN)** | Web application project | Laravel · Blade |
-
 ### Tech stack
 
 **Languages:** `Python` · `PHP` · `JavaScript` · `TypeScript` · `HTML` · `CSS`
