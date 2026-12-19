@@ -14,6 +14,53 @@
 
 ---
 
+## Featured project: MCP-CAPCUT
+
+**An AI editing skill for ASMR creators.** You hand Claude a folder of raw camera clips. It builds a ready-to-polish CapCut draft: the cuts, titles, subtitles and chapters.
+
+<table>
+  <tr>
+    <th align="center">Editing one video before</th>
+    <th align="center">With MCP-CAPCUT</th>
+    <th align="center">Time saved</th>
+  </tr>
+  <tr>
+    <td align="center"><h3>~2 hours</h3></td>
+    <td align="center"><h3>~10 minutes</h3></td>
+    <td align="center"><h3>12× faster</h3></td>
+  </tr>
+</table>
+
+**How it works**
+
+1. **Drop in raw footage:** a folder of camera clips from one episode
+2. **Ask Claude:** "Rough cut this episode" or "Make a Short"
+3. **The skill edits:** it finds retakes, cuts dead time, and adds titles, subtitles and chapters
+4. **Open CapCut:** the draft is ready to review and export
+
+**Demo: a real result from episode 17**
+
+
+
+https://github.com/user-attachments/assets/6325a2f3-cf94-4a84-8e17-b081efafdbe3
+
+
+
+<details>
+<summary><b>Watch the Shorts version (9:16)</b></summary>
+
+
+
+https://github.com/user-attachments/assets/eb49b3c4-e1d7-4ace-8e8e-ff1813c4635e
+
+
+
+</details>
+
+Built with `Python` · `MCP (Model Context Protocol)` · `Claude` · `CapCut drafts`
+
+---
+
 ### About me
 
 - I build **AI-powered tools** that automate real, boring work
@@ -26,8 +73,9 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| **MCP-CAPCUT** | MCP server that turns raw footage into CapCut drafts: rough cuts, titles, subtitles, chapters | Python · MCP · AI |
+| **MCP-CAPCUT** | AI editing skill for ASMR creators: turns raw footage into CapCut drafts, cutting editing time from 2 hours to 10 minutes | Python · MCP · AI |
 | **spaceweb-site** | Modern, fast website | Astro |
+
 ### Tech stack
 
 **Languages:** `Python` · `PHP` · `JavaScript` · `TypeScript` · `HTML` · `CSS`
