@@ -42,16 +42,10 @@
 
 
 
-https://github.com/user-attachments/assets/6325a2f3-cf94-4a84-8e17-b081efafdbe3
+
+https://github.com/user-attachments/assets/3e7863c5-928c-4334-bea8-7e3c0dda11bd
 
 
-
-<details>
-<summary><b>Watch the Shorts version (9:16)</b></summary>
-
-
-
-https://github.com/user-attachments/assets/eb49b3c4-e1d7-4ace-8e8e-ff1813c4635e
 
 
 
